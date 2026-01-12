@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>Pet Shop Srećna Šapica</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>🐾 Srećna Šapica</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Početna</a></li>
+                    <li><a href="o-nama.html">O nama</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                    <li><a href="korpa.html" class="cart-icon">🛒 <span id="cart-count">0</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="hero-banner">
+    <h2>Najbolji prijatelji zaslužuju najbolje</h2>
+    <p>Otkrijte našu premium kolekciju hrane, igračaka i opreme za vaše ljubimce.</p>
+    <a href="#shop-section" class="hero-btn">Pogledaj Ponudu ⬇</a>
+</div>
+
+<main class="container" id="shop-section">
+    
+    <div class="filter-menu" style="margin-top: 50px;">
+        <button class="filter-btn active" data-filter="sve">Svi proizvodi</button>
+        <button class="filter-btn" data-filter="psi">Za Pse</button>
+        <button class="filter-btn" data-filter="macke">Za Mačke</button>
+        <button class="filter-btn" data-filter="ribe">Akvaristika</button>
+    </div>
+
+    <section id="products-container" class="products-grid">
+        </section>
+</main>
+
+    <main class="container">
+        <div class="filter-menu">
+            <button class="filter-btn active" data-filter="sve">Svi proizvodi</button>
+            <button class="filter-btn" data-filter="psi">Za Pse</button>
+            <button class="filter-btn" data-filter="macke">Za Mačke</button>
+            <button class="filter-btn" data-filter="ribe">Akvaristika</button>
+        </div>
+
+        <section id="products-container" class="products-grid">
+            </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Pet Shop Srećna Šapica.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

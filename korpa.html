@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korpa - Srećna Šapica</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>🐾 Srećna Šapica</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Početna</a></li>
+                    <li><a href="o-nama.html">O nama</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                    <li><a href="korpa.html" class="cart-icon">🛒 <span id="cart-count">0</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2 class="page-title">Vaša Korpa</h2>
+        
+        <div class="cart-container">
+            <table class="cart-table">
+                <thead>
+                    <tr>
+                        <th>Slika</th>
+                        <th>Naziv Proizvoda</th>
+                        <th>Količina</th>
+                        <th>Cena</th>
+                        <th>Akcija</th>
+                    </tr>
+                </thead>
+                <tbody id="cart-items">
+                    </tbody>
+            </table>
+
+            <div class="cart-summary">
+                <p class="total-price-label">Ukupno za plaćanje:</p>
+                <div class="total-price-value"><span id="total-price">0</span> RSD</div>
+                
+                <div style="margin-top: 20px;">
+                    <button id="clear-cart" style="background:none; border:none; color: #ff7675; cursor:pointer; margin-right: 20px; font-weight:bold;">Isprazni korpu</button>
+                    <button id="checkout" class="checkout-btn">Završi kupovinu ➔</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Pet Shop Srećna Šapica.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

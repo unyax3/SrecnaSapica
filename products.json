@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "kategorija": "psi",
+    "naziv": "Granule za Pse Govedina MyPets",
+    "cena": 2500,
+    "slika": "https://online.idea.rs/images/products/662/662002865_1l.jpg?1713518111",
+    "opis": "Suva hrana bogata proteinima. Pakovanje od 10kg."
+  },
+  {
+    "id": 2,
+    "kategorija": "macke",
+    "naziv": "Grebalica Kula Bež MOKSI",
+    "cena": 3200,
+    "slika": "https://img.ep-cdn.com/i/500/500/nx/nxrlmfqoijdhkuwsbpya/moksi-tvr35-1-grebalica-za-macke-bez-cene.jpg",
+    "opis": "Stabilna grebalica sa postoljem i igračkom."
+  },
+  {
+    "id": 3,
+    "kategorija": "psi",
+    "naziv": "Tvrda Gumena Koska ROGZ",
+    "cena": 450,
+    "slika": "https://www.vetanima.rs/images/product/original/RYU03B-1.jpg",
+    "opis": "Igračka za čišćenje zuba, izuzetno izdržljiva."
+  },
+  {
+    "id": 4,
+    "kategorija": "ribe",
+    "naziv": "Akvarijum Stakleni 20L",
+    "cena": 4500,
+    "slika": "https://aquazooshop.rs/wp-content/uploads/2025/07/hexa-set-300x300.jpg",
+    "opis": "Prazan akvarijum spreman za formiranje, sa filterom."
+  },
+  {
+    "id": 5,
+    "kategorija": "psi",
+    "naziv": "Mekani Krevet Sivi BOSTON",
+    "cena": 3500,
+    "slika": "https://rsplusb2bee.blob.core.windows.net/df0a48b4-be01-44e1-1351-08d9ae8120be/SalesItemImage/8c5d7b4a-cdd3-42b2-ab55-74008adbb809/17f7fb7a-81b2-474d-b389-020c26c926d5-Krevet-Boston-sivi-80x60-cm_w536.jpg",
+    "opis": "Krevet od memorijske pene, periva navlaka."
+  },
+  {
+    "id": 6,
+    "kategorija": "macke",
+    "naziv": "Posude za Hranu Set",
+    "cena": 1200,
+    "slika": "https://www.volimsvojdom.rs/wf-proizvodiPics/144111/keramicki-set-na-postolju-2-%C3%97-0-6l-15-cm-trixie-24641.webp",
+    "opis": "Keramičke posude na drvenom postolju."
+  }
+]
