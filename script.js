@@ -15,14 +15,13 @@ $(document).ready(function() {
         $('#custom-modal').fadeOut();
     });
 
-    // Zatvaranje modala ako klikneš sa strane (na tamnu pozadinu)
+    // Zatvaranje modala ako se klikne sa strane (na tamnu pozadinu)
     $('#custom-modal').click(function(e) {
         if (e.target.id === "custom-modal") {
             $(this).fadeOut();
         }
     });
-
-    // --- Ostatak tvoje logike ---
+    // Logiccc
     let path = window.location.pathname;
     let page = path.split("/").pop();
     let allProducts = [];
@@ -99,14 +98,14 @@ $(document).ready(function() {
 
     // --- LOGIKA ZA KONTAKT FORMU ---
     $('#send-message').click(function() {
-        // Uzimamo vrednosti iz polja
+        // Uzimanje vrednosti iz polja
         let ime = $('#contact-name').val();
         let email = $('#contact-email').val();
         let poruka = $('#contact-text').val();
 
         // Provera da li je neko polje prazno
         if (ime === "" || email === "" || poruka === "") {
-            // Pozivamo naš stilizovani modal sa greškom
+            // Pozivamnje stilizovanog modala sa greškom
             showModal("Greška!", "Molimo vas popunite sva polja pre slanja.");
             return; // Prekini funkciju ovde
         }
@@ -114,7 +113,7 @@ $(document).ready(function() {
         // Ako je sve ok, prikazi uspeh
         showModal("Poruka je poslata!", "Hvala Vam, " + ime + ". Odgovorićemo vam uskoro na vašu email adresu.");
 
-        // Isprazni polja da izgleda kao da je stvarno poslato
+        // da izgleda kao da je stvarno poslato
         $('#contact-name').val('');
         $('#contact-email').val('');
         $('#contact-text').val('');
@@ -128,7 +127,7 @@ function showModal(naslov, poruka) {
     $('#custom-modal').css('display', 'flex').hide().fadeIn(); // Flex za centriranje
 }
 
-// --- OSTALE FUNKCIJE ---
+// OSTALE FUNKCIJE 
 function addToCart(proizvod) {
     let korpa = JSON.parse(localStorage.getItem('korpa')) || [];
     korpa.push(proizvod);
